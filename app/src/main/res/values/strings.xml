@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Kotoba Quest</string>
+    <string name="start_button">Start Button</string>
+    <string name="desc_quiz_button">Quiz Now Button</string>
+    <string name="chapter_image">Chapter Image</string>
+
+</resources>
